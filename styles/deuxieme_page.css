@@ -1,0 +1,521 @@
+@charset "utf-8";
+/* ---HEADER --- */
+header h1 {
+    text-align: center;
+    color: #0A3D91;
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 3em;
+    margin: 20px 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #0A3D91;
+    padding: 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+nav .logo {
+    display: flex;
+    align-items: center;
+    color: white;
+    font-size: 1.5em;
+    font-weight: bold;
+	text-align: center; 
+}
+
+
+
+nav .logo img {
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 10px;
+    cursor: pointer; /* Clicable */
+}
+
+.slogan {
+    font-size: 1.1em;
+    color: #FFD700;
+    font-style: italic;
+    margin-top: 4px;
+    text-align: center;
+    width: 100%;
+}
+
+
+
+/* Menu navigation à droite */
+nav ul.nav-bottom {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+    margin-left: auto;      
+    background: none;       
+    border-radius: 0;       
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #f0a500;
+}
+
+
+body {
+    background-image: url('../images/back.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin: 0;
+    font-family: 'Georgia', sans-serif;
+}
+
+footer {
+    background-color: #0A3D91;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+footer .footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+footer .footer-col {
+    flex:1;
+    min-width: 200px;
+    margin: 10px;
+}
+
+footer a {
+    color: #FFD700;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* ==================== CONTENU PAGE 3 ==================== */
+
+main {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+    box-sizing: border-box;
+    color: #06224f;
+}
+
+/* Texte introductif */
+.intro-reservation {
+    background:  #D6E4FF;
+    padding: 20px 25px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.intro-reservation h2 {
+    margin-top: 0;
+    color: #0A3D91;
+}
+
+/* Cartes des voyages */
+.voyages-section {
+    margin-bottom: 40px;
+}
+
+.voyages-section h2 {
+    text-align: center;
+    color: #0A3D91;
+    margin-bottom: 20px;
+}
+
+.voyage-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.voyage-card {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 20px;
+    padding: 20px;
+    width: 320px;
+    box-sizing: border-box;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.voyage-card h3 {
+    margin-top: 0;
+    color: #0A3D91;
+}
+
+.voyage-tagline {
+    font-style: italic;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+/* ==================== CARROUSEL GUIDES ==================== */
+
+.guides-section {
+    margin: 40px 0;
+    text-align: center;
+}
+
+.guides-section h2 {
+    color: #0A3D91;
+    margin-bottom: 10px;
+}
+
+.guides-section p {
+    margin-bottom: 20px;
+}
+
+/* Structure du carrousel */
+.guide-carousel {
+    position: relative;
+    max-width: 600px;
+    margin: 0 auto 40px auto;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 25px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* On cache les boutons radio */
+.guide-carousel input[type="radio"] {
+    display: none;
+}
+
+.guide-carousel .guide-slide {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.guide-card-inner {
+    text-align: center;
+}
+
+.guide-card-inner img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid #0A3D91;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.25);
+}
+
+.guide-name {
+    font-size: 1.4em;
+    font-weight: bold;
+    margin-top: 10px;
+    color: #0A3D91;
+}
+
+.guide-role {
+    font-style: italic;
+    margin-bottom: 6px;
+}
+
+.guide-desc {
+    max-width: 350px;
+    margin: 0 auto;
+    font-size: 0.95em;
+}
+
+/* Flèches */
+.guide-carousel .arrow {
+    font-size: 2.2em;
+    cursor: pointer;
+    user-select: none;
+    padding: 10px;
+    transition: transform 0.2s, background 0.2s;
+    border-radius: 50%;
+}
+
+.guide-carousel .arrow:hover {
+    transform: scale(1.1);
+    background: rgba(10,61,145,0.1);
+}
+
+/* Affichage selon le bouton radio sélectionné */
+#guide-mickey:checked ~ .slides .slide-mickey,
+#guide-dingo:checked  ~ .slides .slide-dingo,
+#guide-donald:checked ~ .slides .slide-donald,
+#guide-minnie:checked ~ .slides .slide-minnie {
+    display: flex;
+}
+
+/* ==================== FORMULAIRE DE RÉSERVATION ==================== */
+
+.reservation-section {
+    margin-bottom: 40px;
+}
+
+.reservation-section h2 {
+    text-align: center;
+    color: #0A3D91;
+    margin-bottom: 20px;
+}
+
+.reservation-form-wrapper {
+    display: flex;
+    justify-content: center;
+}
+
+.reservation-form {
+    background: #D6E4FF;
+    border-radius: 20px;
+    padding: 25px 30px;
+    max-width: 1000px;
+    width: 100%;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    box-sizing: border-box;
+}
+
+.reservation-form .form-group {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Chaque question sur une nouvelle ligne */
+.reservation-form label {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.reservation-form input,
+.reservation-form select,
+.reservation-form textarea {
+    padding: 8px 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-family: inherit;
+    font-size: 0.95em;
+    box-sizing: border-box;
+}
+
+.reservation-form textarea {
+    resize: vertical;
+    min-height: 70px;
+}
+
+.reservation-form small {
+    font-size: 0.8em;
+    color: #555;
+}
+
+/* Ligne pour les boutons radio / cases à cocher */
+.inline-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.inline-options label {
+    font-weight: normal;
+    margin-bottom: 0;
+}
+
+/* Bouton d'envoi */
+.reservation-form button[type="submit"] {
+    margin-top: 10px;
+    width: 100%;
+    padding: 10px;
+    border-radius: 15px;
+    border: none;
+    font-size: 1em;
+    font-weight: bold;
+    background-color: #0A3D91;
+    color: white;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.1s;
+}
+
+.reservation-form button[type="submit"]:hover {
+    background-color: #08407a;
+    transform: translateY(-1px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .voyage-card {
+        width: 100%;
+    }
+
+    .guide-carousel .guide-slide {
+        flex-direction: column;
+    }
+}
+
+
+main h2
+{
+	font-size: 150%;
+	text-decoration:underline ;
+	padding-left: 20px;     
+    margin-left: 10px;      
+  
+}
+
+main h3
+{
+	font-size: 110%;
+	text-decoration:underline ;
+	padding-left: 20px;     
+    margin-left: 10px; 
+ }
+ 
+article 
+{
+  margin-bottom: 100px;
+}
+
+.map-image-section {
+    text-align: center;
+    margin: 40px auto;
+}
+
+.map-image-section h2 {
+    color: #0A3D91;
+    margin-bottom: 20px;
+}
+
+.map-image {
+    width: 90%;             /* taille de l’image ajustable */
+    max-width: 1200px;      /* limite pour que ça reste propre */
+    border-radius: 20px;    /* coins arrondis */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25); /* petite ombre élégante */
+}
+
+footer 
+{
+    background-color: #0A3D91;
+}
+footer p
+{
+	text-align:right;
+	text-decoration:underline ;
+}
+
+p 
+{
+  margin-bottom: 10px; 
+  text-indent: 20px;   
+}
+footer address p
+{
+	text-align:center
+}
+
+table
+{
+	padding:10%;
+	border-collapse: collapse;
+	margin: 0 auto; 
+}
+thead th
+{
+	background-color:gold;
+	font-weight: bold;
+}
+
+th, td
+{ 
+    text-align: center;  
+	vertical-align: middle;
+	border:2px solid white;
+	padding: 8px;
+}
+
+tfoot th
+{
+	background: gold;
+	font-weight:bold;
+}
+tfoot td 
+{
+  background-color: lightgray; /* fond différent */
+  font-weight: bold;            /* texte en gras */
+  color: darkblue;              /* couleur du texte */
+}
+tbody tr:nth-child(odd) {
+  background-color: lightgreen; 
+}
+
+tbody tr:nth-child(even) {
+  background-color: lightpink;
+}
+caption {
+  caption-side: bottom;     /* positionne le caption en bas du tableau */
+  font-style: italic;       /* écriture différenciée */
+  color: #444;              /* gris doux */
+  padding-top: 10px;        /* espace entre tableau et légende */
+  text-align: center;       /* centré */
+  background:blue;
+}
+
+
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    nav .logo {
+        flex-direction: column;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+   .voyage-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .image-section {
+        max-width: 80%;
+    }
+
+    .image-section .info {
+        text-align: center;
+    }
+
+    .text-section {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 2em;
+    }
+
+    .toggle-btn, .btn-toggle {
+        font-size: 0.9em;
+        padding: 8px 12px;
+    }
+}

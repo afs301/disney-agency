@@ -1,0 +1,182 @@
+@charset "utf-8";
+
+/*--- HEADER --- */
+header h1 {
+    text-align: center;
+    color: #0A3D91;
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 3em;
+    margin: 20px 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #0A3D91;
+    padding: 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+nav .logo {
+    display: flex;
+    align-items: center;
+    color: white;
+    font-size: 1.5em;
+    font-weight: bold;
+	text-align: center; 
+}
+
+nav .logo img {
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 10px;
+    cursor: pointer; /* Clicable */
+}
+
+.slogan {
+    font-size: 1.1em;
+    color: #FFD700;
+    font-style: italic;
+    margin-top: 4px;
+    text-align: center;
+    width: 100%;
+}
+
+
+/* Menu navigation à droite */
+nav ul.nav-bottom {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+    margin-left: auto;      
+    background: none;       
+    border-radius: 0;       
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #f0a500;
+}
+
+
+/* --- BODY --- */
+body {
+   background-image: url('../images/back.jpg'); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin: 0;
+    font-family: 'Georgia', sans-serif;
+}
+
+
+
+
+/* --- FOOTER --- */
+footer {
+    background-color: #0A3D91;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+footer .footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+footer .footer-col {
+    flex:1;
+    min-width: 200px;
+    margin: 10px;
+}
+
+footer a {
+    color: #FFD700;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+.about-us-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px;
+    font-family: 'Georgia', sans-serif; 
+    color: #0A3D91;
+}
+
+.intro .paragraph {
+    max-width: 600px;
+    padding: 20px;
+    margin: 30px 0;
+    border-radius: 10px;
+    font-size: 1.1em;
+}
+
+.bg-light-left {
+    background-color: #EEF6FF;
+    text-align: left;
+}
+
+.bg-light-right {
+    background-color: #D6E4FF;
+    text-align: right;
+}
+
+.facts {
+    margin: 50px 0;
+}
+
+.facts-list {
+    list-style: none;
+    padding: 0;
+    font-weight: 600;
+}
+
+.facts-list li {
+    margin-bottom: 12px;
+}
+
+.image-background {
+    position: relative;
+    background-image: url('images/about-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    color: white;
+    text-align: center;
+}
+
+.overlay-text {
+    background: rgba(10, 61, 145, 0.75);
+    padding: 40px;
+    border-radius: 15px;
+    max-width: 500px;
+}
+
+.logo-large {
+    width: 200px;
+    margin-bottom: 20px;
+}

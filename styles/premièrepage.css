@@ -1,0 +1,268 @@
+@charset "utf-8";
+/* HEADER ---*/
+header h1 {
+    text-align: center;
+    color: #0A3D91;
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 3em;
+    margin: 20px 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #0A3D91;
+    padding: 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+nav .logo {
+    display: flex;
+    align-items: center;
+    color: white;
+    font-size: 1.5em;
+    font-weight: bold;
+	text-align: center; 
+}
+
+nav .logo img {
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 10px;
+    cursor: pointer; /* Clicable */
+}
+
+.slogan {
+    font-size: 1.1em;
+    color: #FFD700;
+    font-style: italic;
+    margin-top: 4px;
+    text-align: center;
+    width: 100%;
+}
+
+/* Menu navigation à droite */
+nav ul.nav-bottom {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+    margin-left: auto;      
+    background: none;       
+    border-radius: 0;       
+}
+
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #f0a500;
+}
+
+p:not(.slogan) {
+    background-color: #EEF6FF;
+    padding: 15px;
+    border-radius: 8px;
+	color: #0A3D91; 
+}
+
+h1, h2, h3 {
+    color: #0A3D91;
+}
+
+/* --- BODY --- */
+body {
+   background-image: url('../images/back.jpg'); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin: 0;
+    font-family: 'Georgia', sans-serif;
+}
+
+
+
+/*--- gallerie roi lion ---*/
+.details-row {
+    display: flex;
+    gap: 10px;
+   flex-direction: column;
+}
+
+
+.slide {
+    display: flex;
+    gap: 10px;
+    overflow: hidden;
+    width: 100%; /* s'adapte à la largeur du conteneur */
+    animation: defilement 20s linear infinite;
+}
+
+.slide img {
+    flex-shrink: 0;
+    width: 120px; /* taille de chaque image */
+    height: 80px; /* hauteur fixe pour uniformité */
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Animation droite → gauche */
+@keyframes defilement {
+    0% {
+        transform: translateX(0%);
+    }
+    100% {
+        transform: translateX(calc(-100% + 120px)); /* ajuste selon nb d'images */
+    }
+}
+
+
+/* --- FOOTER --- */
+footer {
+    background-color: #0A3D91;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+footer .footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+footer .footer-col {
+    flex:1;
+    min-width: 200px;
+    margin: 10px;
+}
+
+footer a {
+    color: #FFD700;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* --- BLOCS VOYAGE --- */
+.voyage-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    margin: 20px 0;
+    flex-wrap: nowrap; /* Permet passage en colonne sur petit écran */
+}
+
+
+.image-section {
+    display: flex;
+    flex-direction: column; /* image puis infos */
+    align-items: center;
+    width: 300px;
+}
+
+
+.image-section img {
+    width: 100%;            /* s'adapte à la largeur max */
+    height: auto;
+    border-radius: 10px;
+}
+
+.image-section .info {
+    margin-top: 10px;
+    text-align: center;
+}
+
+.text-section {
+    flex: 1;
+	min-width: 250px;
+}
+
+/* --- BOUTON DÉROULANT --- */
+.toggle-btn, .btn-toggle {
+    background-color: #0A3D91; 
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    margin-top: 10px;
+}
+
+.toggle-btn::-webkit-details-marker {
+    display: none; /* Enlève la flèche par défaut */
+}
+
+.bloc-activites {
+    margin-top: 10px;
+}
+
+.bloc-activites ul {
+    padding-left: 20px;
+}
+
+/* --- LISTE FORMULE --- */
+.bloc {
+    margin-top: 15px;
+}
+
+.bloc ul {
+    list-style: disc;
+    padding-left: 20px;
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    nav .logo {
+        flex-direction: column;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+   .voyage-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .image-section {
+        max-width: 80%;
+    }
+
+    .image-section .info {
+        text-align: center;
+    }
+
+    .text-section {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 2em;
+    }
+
+    .toggle-btn, .btn-toggle {
+        font-size: 0.9em;
+        padding: 8px 12px;
+    }
+}
+
